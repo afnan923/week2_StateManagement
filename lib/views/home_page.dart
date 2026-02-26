@@ -33,24 +33,29 @@ class _MyHomePageState extends State<MyHomePage> {
               ],
             ),
           ),
-          floatingActionButton: Row(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: [
-              FloatingActionButton(
-                onPressed: () {
-                  value.increment();
-                },
-                tooltip: 'Increment',
-                child: const Icon(Icons.add),
-              ),
+          floatingActionButtonLocation:
+              FloatingActionButtonLocation.centerFloat,
+          floatingActionButton: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16.0),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
                 FloatingActionButton(
-                onPressed: () {
-                  value.decrement();
-                },
-                tooltip: 'Decrement',
-                child: const Icon(Icons.remove),
-              ),
-            ],
+                  onPressed: () {
+                    value.increment();
+                  },
+                  tooltip: 'Increment',
+                  child: const Icon(Icons.add),
+                ),
+                FloatingActionButton(
+                  onPressed: () {
+                    value.decrement();
+                  },
+                  tooltip: 'Decrement',
+                  child: const Icon(Icons.remove),
+                ),
+              ],
+            ),
           ),
         );
       },
